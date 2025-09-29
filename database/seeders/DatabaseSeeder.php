@@ -25,6 +25,9 @@ class DatabaseSeeder extends Seeder
             PhanQuyenSeeding::class,
             ChiTietPhanQuyenSeeding::class,
             ThongBaoSeeding::class,
+            DonHangSeeding::class,
+            ChiTietDonHangSeeding::class,
+            GiaoDichSeeding::class,
         ]);
     }
 }

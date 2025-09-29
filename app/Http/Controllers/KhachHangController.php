@@ -18,12 +18,24 @@ class KhachHangController extends Controller
 {
     public function logout(Request $request)
     {
-
+        $tai_khoan_dang_dang_nhap   = Auth::guard('sanctum')->user();
+        $tai_khoan_dang_dang_nhap->tokens()->delete();
+        return response()->json([
+            'status' => true,
+            'message' => "Đã đăng xuất thành công!"
+        ]);
     }
 
     public function logoutAll(Request $request)
     {
-
+        $tai_khoan_dang_dang_nhap = Auth::guard('sanctum')->user();
+        foreach ($tai_khoan_dang_dang_nhap->tokens as $token) {
+            $token->delete();
+        }
+        return response()->json([
+            'status' => true,
+            'message' => "Đã đăng xuất thành công!"
+        ]);
     }
 
     public function dataKhachHang()
