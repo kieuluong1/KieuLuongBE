@@ -28,6 +28,7 @@ class DonHangSeeding extends Seeder
                 'so_tien_giam' => 85800, // 10% của 858000
                 'so_tien_thanh_toan' => 772200,
                 'is_thanh_toan' => 1,
+                'phuong_thuc' => 'COD',
                 'created_at' => Carbon::now()->subDays(5),
                 'updated_at' => Carbon::now()->subDays(5),
             ],
@@ -40,6 +41,7 @@ class DonHangSeeding extends Seeder
                 'so_tien_giam' => 398000, // 20% của 1990000
                 'so_tien_thanh_toan' => 1592000,
                 'is_thanh_toan' => 1,
+                'phuong_thuc' => 'COD',
                 'created_at' => Carbon::now()->subDays(3),
                 'updated_at' => Carbon::now()->subDays(3),
             ],
@@ -52,6 +54,7 @@ class DonHangSeeding extends Seeder
                 'so_tien_giam' => 0,
                 'so_tien_thanh_toan' => 3290000,
                 'is_thanh_toan' => 0,
+                'phuong_thuc' => 'COD',
                 'created_at' => Carbon::now()->subDays(1),
                 'updated_at' => Carbon::now()->subDays(1),
             ],
@@ -64,6 +67,7 @@ class DonHangSeeding extends Seeder
                 'so_tien_giam' => 158700, // 15% của 1058000
                 'so_tien_thanh_toan' => 899300,
                 'is_thanh_toan' => 1,
+                'phuong_thuc' => 'COD',
                 'created_at' => Carbon::now()->subHours(12),
                 'updated_at' => Carbon::now()->subHours(12),
             ],
@@ -76,6 +80,7 @@ class DonHangSeeding extends Seeder
                 'so_tien_giam' => 525000, // 25% của 2100000
                 'so_tien_thanh_toan' => 1575000,
                 'is_thanh_toan' => 1,
+                'phuong_thuc' => 'COD',
                 'created_at' => Carbon::now()->subHours(6),
                 'updated_at' => Carbon::now()->subHours(6),
             ],
@@ -88,6 +93,7 @@ class DonHangSeeding extends Seeder
                 'so_tien_giam' => 0,
                 'so_tien_thanh_toan' => 988000,
                 'is_thanh_toan' => 0,
+                'phuong_thuc' => 'COD',
                 'created_at' => Carbon::now()->subHours(2),
                 'updated_at' => Carbon::now()->subHours(2),
             ],
@@ -100,6 +106,7 @@ class DonHangSeeding extends Seeder
                 'so_tien_giam' => 1024000, // 40% của 2560000
                 'so_tien_thanh_toan' => 1536000,
                 'is_thanh_toan' => 1,
+                'phuong_thuc' => 'COD',
                 'created_at' => Carbon::now()->subHours(1),
                 'updated_at' => Carbon::now()->subHours(1),
             ],
@@ -112,6 +119,7 @@ class DonHangSeeding extends Seeder
                 'so_tien_giam' => 87600, // 10% của 876000
                 'so_tien_thanh_toan' => 788400,
                 'is_thanh_toan' => 1,
+                'phuong_thuc' => 'COD',
                 'created_at' => Carbon::now()->subMinutes(30),
                 'updated_at' => Carbon::now()->subMinutes(30),
             ],

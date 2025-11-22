@@ -17,7 +17,7 @@ class NhanVienController extends Controller
 {
     public function getData()
     {
-        
+
         $id_chuc_nang = 22;
         $login = Auth::guard('sanctum')->user();
         $id_quyen = $login->$id_chuc_nang;
@@ -38,9 +38,19 @@ class NhanVienController extends Controller
             'data' => $data
         ]);
     }
+    // public function logout(Request $request)
+    // {
+    //     $tai_khoan_dang_dang_nhap   = Auth::guard('sanctum')->user();
+    //     $tai_khoan_dang_dang_nhap->tokens()->delete();
+
+    //     return response()->json([
+    //         'status'    =>  true,
+    //         'message'   =>  'Đăng xuất thành công'
+    //     ]);
+    // }
     public function store(NhanVienThemMoiRequest $request)
     {
-        
+
         $id_chuc_nang = 23;
         $login = Auth::guard('sanctum')->user();
         $id_quyen = $login->$id_chuc_nang;
@@ -63,11 +73,11 @@ class NhanVienController extends Controller
             'id_quyen'      => $request->id_quyen,
         ]);
         ThongBao::create([
-            'tieu_de'           =>  'Thêm mới',        
-            'noi_dung'          =>  'Thêm nhân viên ' .$request->ho_va_ten.' thành công',     
+            'tieu_de'           =>  'Thêm mới',
+            'noi_dung'          =>  'Thêm nhân viên ' .$request->ho_va_ten.' thành công',
             'icon_thong_bao'    =>   'fa-solid fa-plus',
             'color_thong_bao'   =>  'text-info',
-            'id_nhan_vien'      => $login->id,  
+            'id_nhan_vien'      => $login->id,
         ]);
         return response()->json([
             'status' => true,
@@ -76,7 +86,7 @@ class NhanVienController extends Controller
     }
     public function destroy(Request $request)
     {
-        
+
         $id_chuc_nang = 24;
         $login = Auth::guard('sanctum')->user();
         $id_quyen = $login->$id_chuc_nang;
@@ -92,11 +102,11 @@ class NhanVienController extends Controller
         //table danh mục tìm id = $request->id và sau đó xóa nó đi
         NhanVien::find($request->id)->delete();
         ThongBao::create([
-            'tieu_de'           =>  'Xoá',        
-            'noi_dung'          =>  'Xoá nhân viên ' .$request->ho_va_ten.' thành công',     
+            'tieu_de'           =>  'Xoá',
+            'noi_dung'          =>  'Xoá nhân viên ' .$request->ho_va_ten.' thành công',
             'icon_thong_bao'    =>   'fa-solid fa-trash',
             'color_thong_bao'   =>  'text-danger',
-            'id_nhan_vien'      => $login->id,  
+            'id_nhan_vien'      => $login->id,
         ]);
         return response()->json([
             'status' => true,
@@ -105,7 +115,7 @@ class NhanVienController extends Controller
     }
     public function checkMail(Request $request)
     {
-        
+
         $id_chuc_nang = 27;
         $login = Auth::guard('sanctum')->user();
         $id_quyen = $login->$id_chuc_nang;
@@ -134,7 +144,7 @@ class NhanVienController extends Controller
     }
     public function update(NhanVienThemMoiRequest $request)
     {
-        
+
         $id_chuc_nang = 25;
         $login = Auth::guard('sanctum')->user();
         $id_quyen = $login->$id_chuc_nang;
@@ -156,11 +166,11 @@ class NhanVienController extends Controller
             'id_quyen'      => $request->id_quyen,
         ]);
         ThongBao::create([
-            'tieu_de'           =>  'Cập nhật',        
-            'noi_dung'          =>  'Cập nhật nhân viên ' .$request->ho_va_ten.' thành công',     
+            'tieu_de'           =>  'Cập nhật',
+            'noi_dung'          =>  'Cập nhật nhân viên ' .$request->ho_va_ten.' thành công',
             'icon_thong_bao'    =>   'fa-solid fa-pen-to-square',
             'color_thong_bao'   =>  'text-success',
-            'id_nhan_vien'      => $login->id,  
+            'id_nhan_vien'      => $login->id,
         ]);
         return response()->json([
             'status' => true,
@@ -174,7 +184,6 @@ class NhanVienController extends Controller
             'email'     => $request->email,
             'password'  => $request->password
         ]);
-
         if ($check) {
             // Lấy thông tin tài khoản đã đăng nhập thành công
             $nhanVien  =   Auth::guard('nhanvien')->user(); // Lấy được thông tin nhân viên đã đăng nhập
@@ -210,7 +219,7 @@ class NhanVienController extends Controller
 
     public function changeStatus(Request $request)
     {
-        
+
         $id_chuc_nang = 26;
         $login = Auth::guard('sanctum')->user();
         $id_quyen = $login->$id_chuc_nang;
@@ -245,7 +254,7 @@ class NhanVienController extends Controller
         }
     }
 
-    public function getDataProfile() 
+    public function getDataProfile()
     {
         $tai_khoan_dang_dang_nhap   = Auth::guard('sanctum')->user();
         return response()->json([

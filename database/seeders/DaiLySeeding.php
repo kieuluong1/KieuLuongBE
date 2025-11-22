@@ -19,9 +19,9 @@ class DaiLySeeding extends Seeder
 
         DB::table('dai_lys')->insert([
             [
-                'ho_va_ten' => 'Nguyễn Văn Nhân',
-                'email' => 'nguyenvannhan@gmail.com',
-                'so_dien_thoai' => '0905666888',
+                'ho_va_ten' => 'Kiều Lương',
+                'email' => 'luongkieu292004@gmail.com',
+                'so_dien_thoai' => '0339023009',
                 'ngay_sinh' => '2003-11-01',
                 'password' => bcrypt('123456'),
                 'ten_doanh_nghiep' => 'Cong Ty DT Ecommere',
@@ -30,8 +30,8 @@ class DaiLySeeding extends Seeder
                 'is_active' => 1,
             ],
             [
-                'ho_va_ten' => 'Phạm Văn Tuấn Kiệt',
-                'email' => 'phamvantuankiet@gmail.com',
+                'ho_va_ten' => 'Kiều Phước Lộc',
+                'email' => 'kieuphuocloc345@gmail.com',
                 'so_dien_thoai' => '0909123456',
                 'ngay_sinh' => '1985-01-01',
                 'password' => bcrypt('123123'),
@@ -41,9 +41,9 @@ class DaiLySeeding extends Seeder
                 'is_active' => 1,
             ],
             [
-                'ho_va_ten' => 'Tran Thi B',
-                'email' => 'tranthib@gmail.com',
-                'so_dien_thoai' => '0909876543',
+                'ho_va_ten' => 'Hoàng',
+                'email' => 'hoang123@gmail.com',
+                'so_dien_thoai' => '0338043005',
                 'ngay_sinh' => '1990-02-02',
                 'password' => bcrypt('1234567'),
                 'ten_doanh_nghiep' => 'Cong Ty Co Phan XYZ',
@@ -52,9 +52,9 @@ class DaiLySeeding extends Seeder
                 'is_active' => 0,
             ],
             [
-                'ho_va_ten' => 'Le Van C',
-                'email' => 'levanc@gmail.com',
-                'so_dien_thoai' => '0912345678',
+                'ho_va_ten' => 'Võ Khắc Tuấn',
+                'email' => 'vokhactuan78@gmail.com',
+                'so_dien_thoai' => '0384568956',
                 'ngay_sinh' => '1980-03-03',
                 'password' => bcrypt('12345678'),
                 'ten_doanh_nghiep' => 'Cong Ty TNHH DICH VU EFG',
@@ -63,8 +63,8 @@ class DaiLySeeding extends Seeder
                 'is_active' => 1,
             ],
             [
-                'ho_va_ten' => 'Pham Thi D',
-                'email' => 'phamthid@gmail.com',
+                'ho_va_ten' => 'Thân Đức Nguyên Chương',
+                'email' => 'thanducnguyenchuong23@gmail.com',
                 'so_dien_thoai' => '0923456789',
                 'ngay_sinh' => '1995-04-04',
                 'password' => bcrypt('123456789'),

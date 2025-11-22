@@ -22,7 +22,7 @@ class NhanVienDangNhapRequest extends FormRequest
     public function rules(): array
     {
         return [
-            'email' => 'required|email|max:255|exists:khach_hangs,email',
+            'email' => 'required|email|max:255|exists:nhan_viens,email',
             'password' => 'required',
         ];
     }

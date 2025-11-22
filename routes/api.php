@@ -26,6 +26,8 @@ Route::post('/khach-hang/dang-xuat-all', [KhachHangController::class, 'logoutAll
 Route::post('/dai-ly/dang-xuat', [DaiLyController::class, 'logout']);
 Route::post('/dai-ly/dang-xuat-all', [DaiLyController::class, 'logoutAll']);
 
+Route::post('/nhan-vien/dang-xuat', [NhanVienController::class, 'logout']);
+
 Route::get('/giao-dich', [GiaoDichController::class, 'index']);
 Route::get('/text', [GiaoDichController::class, 'convertToId']);
 
@@ -116,6 +118,7 @@ Route::post('/dai-ly/nhap-kho/update', [DaiLyNhapKhoController::class, 'update']
 Route::get('/dai-ly/nhap-kho/data-nhap', [DaiLyNhapKhoController::class, 'getData'])->middleware("DaiLyMiddle");
 
 Route::post('/nhan-vien/dang-nhap', [NhanVienController::class, 'dangNhap']);
+
 Route::post('/dai-ly/dang-nhap', [DaiLyController::class, 'dangNhap']);
 Route::post('/dai-ly/dang-ky', [DaiLyController::class, 'dangKy']);
 Route::post('/dai-ly/kich-hoat', [DaiLyController::class, 'kichHoat']);

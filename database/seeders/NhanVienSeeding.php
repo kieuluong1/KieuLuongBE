@@ -19,19 +19,19 @@ class NhanVienSeeding extends Seeder
 
         DB::table('nhan_viens')->insert([
             [
-                'email'             =>  'nguyenvannhan@gmail.com',
+                'email'             =>  'kieuluong99@gmail.com',
                 'password'          =>  bcrypt('123456'),
-                'ho_va_ten'         =>  'Nguyễn Văn Nhân',
+                'ho_va_ten'         =>  'Kiều Lương',
                 'so_dien_thoai'     =>  '0905.111.333',
                 'dia_chi'           =>  'Đà Nẵng',
                 'tinh_trang'        =>  1,
                 'id_quyen'          =>  1,
             ],
-            [
-                'email'             =>  'phamvantuankiet@gmail.com',
+             [
+                'email'             =>  'luongkieu2992004@gmail.com',
                 'password'          =>  bcrypt('123456'),
-                'ho_va_ten'         =>  'Phạm Văn Tuấn Kiệt',
-                'so_dien_thoai'     =>  '03.888.24.999',
+                'ho_va_ten'         =>  'Kiều Lương',
+                'so_dien_thoai'     =>  '03.39023.009',
                 'dia_chi'           =>  'Đà Nẵng',
                 'tinh_trang'        =>  1,
                 'id_quyen'          =>  1,

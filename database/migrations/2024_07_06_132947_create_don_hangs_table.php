@@ -20,6 +20,7 @@ return new class extends Migration
             $table->string('ma_code_giam')->nullable();
             $table->integer('so_tien_giam')->default(0);
             $table->integer('so_tien_thanh_toan');
+            $table->string('phuong_thuc')->default('COD');
             $table->integer('is_thanh_toan')->default(0);
             $table->timestamps();
         });
